@@ -1,0 +1,1434 @@
+{
+  "version": "4.5",
+  "name": "Coverage: Windows Security/Application/System/PowerShell",
+  "description": "Coverage based on data sources mapped to Windows logs.",
+  "domain": "enterprise-attack",
+  "techniques": [
+    {
+      "techniqueID": "T1588.002",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1105",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1078",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation, Logon Session: Logon Session Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1204.002",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1071.001",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566.001",
+      "score": 1,
+      "comment": "Covered via: File: File Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1003.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, Logon Session: Logon Session Creation, Process: Process Creation, Windows Registry: Windows Registry Key Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1190",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1033",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Access, Process: Process Creation, Windows Registry: Windows Registry Key Access",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1547.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Modification, Process: Process Creation, Windows Registry: Windows Registry Key Creation, Windows Registry: Windows Registry Key Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1053.005",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Modification, Process: Process Creation, Scheduled Job: Scheduled Job Creation, Windows Registry: Windows Registry Key Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1203",
+      "score": 1,
+      "comment": "Covered via: File: File Modification, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1133",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1560.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1016",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1070.004",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Deletion",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1140",
+      "score": 1,
+      "comment": "Covered via: File: File Modification, Process: Process Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1018",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Access, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1005",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Access, Process: Process Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1083",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1087.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1505.003",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, File: File Modification, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1082",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1583.001",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1068",
+      "score": 1,
+      "comment": "Covered via: Driver: Driver Load, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.013",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, File: File Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1056.001",
+      "score": 1,
+      "comment": "Covered via: Driver: Driver Load, Windows Registry: Windows Registry Key Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1003.004",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Windows Registry: Windows Registry Key Access",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1132.001",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1189",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.010",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Metadata, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1036.005",
+      "score": 1,
+      "comment": "Covered via: File: File Metadata, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1074.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Access, File: File Creation, Windows Registry: Windows Registry Key Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059.005",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1204.001",
+      "score": 1,
+      "comment": "Covered via: File: File Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1021.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Logon Session: Logon Session Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1555.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Access",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1199",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation, Logon Session: Logon Session Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566.002",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1049",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1003.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Access",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1041",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Access",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1057",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1587.001",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1195.002",
+      "score": 1,
+      "comment": "Covered via: File: File Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1078.003",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation, Logon Session: Logon Session Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1218.011",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Metadata, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1102.002",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1069.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1047",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1608.001",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1574.001",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, File: File Modification, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1021.001",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation, Logon Session: Logon Session Metadata, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1012",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation, Windows Registry: Windows Registry Key Access",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1591.002",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1078.004",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation, Logon Session: Logon Session Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0817",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1112",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation, Windows Registry: Windows Registry Key Creation, Windows Registry: Windows Registry Key Deletion, Windows Registry: Windows Registry Key Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1113",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1583.003",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1555",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Access, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1003.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Access, File: File Creation, Windows Registry: Windows Registry Key Access",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1543.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Driver: Driver Load, File: File Metadata, Process: Process Creation, Service: Service Creation, Service: Service Modification, Windows Registry: Windows Registry Key Creation, Windows Registry: Windows Registry Key Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1210",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059.006",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1213.002",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1046",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.004",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Metadata, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1573.001",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1489",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Modification, Process: Process Creation, Service: Service Metadata, Windows Registry: Windows Registry Key Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1569.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation, Service: Service Creation, Windows Registry: Windows Registry Key Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1552.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Access, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Metadata, Process: Process Creation, Script: Script Execution, Windows Registry: Windows Registry Key Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1571",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1570",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Metadata, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1090.002",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1548.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation, Windows Registry: Windows Registry Key Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1660",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1589.002",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1074.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Access, File: File Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1095",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1003.005",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1584.002",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1559.002",
+      "score": 1,
+      "comment": "Covered via: Process: Process Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1036",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Metadata, File: File Modification, Process: Process Creation, Scheduled Job: Scheduled Job Metadata, Scheduled Job: Scheduled Job Modification, Service: Service Creation, Service: Service Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1087.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Access, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1071.004",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1119",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Access, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1555.005",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Access",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.002",
+      "score": 1,
+      "comment": "Covered via: File: File Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1219",
+      "score": 1,
+      "comment": "Covered via: Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1485",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Deletion, File: File Modification, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1598.003",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0862",
+      "score": 1,
+      "comment": "Covered via: File: File Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1114.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Logon Session: Logon Session Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1595.002",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1560",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, Process: Process Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1070.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Deletion, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1136.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1078.002",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation, Logon Session: Logon Session Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1608.004",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1030",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1518.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1562.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Driver: Driver Load, Process: Process Creation, Service: Service Metadata, Windows Registry: Windows Registry Key Deletion, Windows Registry: Windows Registry Key Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1040",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1584.004",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1110",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0865",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1135",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0852",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1090",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1583",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1213",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1588.001",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1098.003",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1656",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1598.004",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1546.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1578.003",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1531",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1048.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Access",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1597.002",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1111",
+      "score": 1,
+      "comment": "Covered via: Driver: Driver Load, Windows Registry: Windows Registry Key Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1451",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1552.006",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Access",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1586.002",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1213.001",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1621",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation, Logon Session: Logon Session Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0853",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1114.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1593.003",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1552.008",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1110.003",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1578.002",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1589.001",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1204",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1213.003",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1583.002",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1056.004",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1588.003",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1021.006",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Logon Session: Logon Session Creation, Process: Process Creation, Service: Service Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1560.002",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1608.002",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1136.003",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059.004",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1070.005",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.015",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, File: File Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1053.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Modification, Process: Process Creation, Scheduled Job: Scheduled Job Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1055.012",
+      "score": 1,
+      "comment": "Covered via: Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1588.004",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1608.003",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1567.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Access",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1055",
+      "score": 1,
+      "comment": "Covered via: File: File Metadata, File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1562.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1218.010",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1564.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Modification, Process: Process Creation, Script: Script Execution, Windows Registry: Windows Registry Key Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1564.011",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1557",
+      "score": 1,
+      "comment": "Covered via: Service: Service Creation, Windows Registry: Windows Registry Key Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1114.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Access",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1070.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Deletion, File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1036.004",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Scheduled Job: Scheduled Job Metadata, Scheduled Job: Scheduled Job Modification, Service: Service Creation, Service: Service Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1573",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1568",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1213.005",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1589",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566",
+      "score": 1,
+      "comment": "Covered via: File: File Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1562.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation, Script: Script Execution, Windows Registry: Windows Registry Key Creation, Windows Registry: Windows Registry Key Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1003.006",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0807",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1591.004",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1586.001",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1584.005",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1585.001",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0819",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1490",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Deletion, Process: Process Creation, Service: Service Metadata, Windows Registry: Windows Registry Key Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1409",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1539",
+      "score": 1,
+      "comment": "Covered via: File: File Access",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1499",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1491.002",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1593",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1592.002",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1106",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1585.002",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1583.004",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1588.006",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1137.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Modification, Process: Process Creation, Windows Registry: Windows Registry Key Creation, Windows Registry: Windows Registry Key Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0884",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1594",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1657",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1048",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Access",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1598.002",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1036.010",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1110.002",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1098.007",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1562.004",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Windows Registry: Windows Registry Key Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1221",
+      "score": 1,
+      "comment": "Covered via: Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1071.002",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1187",
+      "score": 1,
+      "comment": "Covered via: File: File Access, File: File Creation, File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1564.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Modification, Process: Process Creation, Windows Registry: Windows Registry Key Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1195",
+      "score": 1,
+      "comment": "Covered via: File: File Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1589.003",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1590.001",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1087.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1518",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1218.005",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1559.001",
+      "score": 1,
+      "comment": "Covered via: Process: Process Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1104",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1218.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059.007",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.003",
+      "score": 1,
+      "comment": "Covered via: File: File Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1583.006",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1021.004",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1056",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Driver: Driver Load, File: File Creation, File: File Modification, Process: Process Creation, Windows Registry: Windows Registry Key Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1547.009",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, File: File Modification, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1115",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1553.006",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation, Windows Registry: Windows Registry Key Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059.010",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Access, File: File Creation, Process: Process Creation, Windows Registry: Windows Registry Key Access",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1546.010",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation, Windows Registry: Windows Registry Key Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1197",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation, Service: Service Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1090.001",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1020",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Access, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1558.001",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1007",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1583.005",
+      "score": 0,
+      "comment": "",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1614.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation, Windows Registry: Windows Registry Key Access",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1036.002",
+      "score": 1,
+      "comment": "Covered via: File: File Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1486",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Modification, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1072",
+      "score": 1,
+      "comment": "Covered via: Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1561.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Driver: Driver Load, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0859",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation, Logon Session: Logon Session Metadata",
+      "enabled": true
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#ffffff",
+      "#00a651"
+    ],
+    "minValue": 0,
+    "maxValue": 1
+  },
+  "legendItems": [
+    {
+      "label": "No coverage",
+      "color": "#ffffff"
+    },
+    {
+      "label": "Covered",
+      "color": "#00a651"
+    }
+  ],
+  "showTacticRowBackground": true,
+  "tacticRowBackground": "#eeeeee",
+  "selectTechniquesAcrossTactics": true,
+  "selectSubtechniquesWithParent": false
+}

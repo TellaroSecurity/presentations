@@ -1,0 +1,2430 @@
+{
+  "version": "4.5",
+  "name": "Coverage: Linux (enabled logging + auditd)",
+  "description": "Technique coverage assuming typical Linux logging plus auditd is enabled. Score 1 = at least one mapped data source available (rebuilt from ATT&CK JSON to mirror prior Excel).",
+  "domain": "enterprise-attack",
+  "techniques": [
+    {
+      "techniqueID": "T1205.002",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Connection Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1066",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1560.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1021.005",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation, Network Traffic: Network Connection Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1156",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1113",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.011",
+      "score": 1,
+      "comment": "Covered via: Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1067",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1037",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Modification, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1557",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow, Service: Service Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1033",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Network Traffic: Network Traffic Flow, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1132.001",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.009",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, File: File Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1556.003",
+      "score": 1,
+      "comment": "Covered via: File: File Modification, Logon Session: Logon Session Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1148",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1056.001",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1564.012",
+      "score": 1,
+      "comment": "Covered via: File: File Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1222.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Metadata, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1110.001",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, Network Traffic: Network Traffic Flow, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1129",
+      "score": 1,
+      "comment": "Covered via: Module: Module Load",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1561.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1498.001",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1492",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1574.007",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1044",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1564.008",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1491.002",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.013",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, File: File Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1499.001",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1014",
+      "score": 1,
+      "comment": "Covered via: File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059.007",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Module: Module Load, Process: Process Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1501",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1123",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1543",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Modification, Process: Process Creation, Service: Service Creation, Service: Service Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1133",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Metadata, Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1539",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1568.002",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1099",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1016.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1548.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Modification, Process: Process Creation, Process: Process Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1560.003",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1069",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1114",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Logon Session: Logon Session Creation, Network Traffic: Network Connection Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1499.003",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1195.001",
+      "score": 1,
+      "comment": "Covered via: File: File Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1561",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1071.004",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1555.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1542.003",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1025",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1074.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1036.005",
+      "score": 1,
+      "comment": "Covered via: File: File Metadata, Process: Process Creation, Process: Process Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1172",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1565.001",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, File: File Deletion, File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1110.002",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1547",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Modification, Module: Module Load, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1192",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1036.008",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1489",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Modification, Process: Process Creation, Process: Process Termination, Service: Service Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1652",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1206",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1087.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1564",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Metadata, File: File Modification, Process: Process Creation, Script: Script Execution, Service: Service Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1204.002",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1071.005",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1080",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, File: File Modification, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1573.001",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1087.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1176.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, Network Traffic: Network Connection Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1568.001",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1497.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1053.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Modification, Process: Process Creation, Scheduled Job: Scheduled Job Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1069.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566.002",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1070.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Deletion, File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1499.004",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1021.004",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation, Network Traffic: Network Connection Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1089",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1487",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566.001",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.008",
+      "score": 1,
+      "comment": "Covered via: File: File Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1119",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1115",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1003.007",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1555.005",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1007",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1040",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1017",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1565.003",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, File: File Deletion, File: File Metadata, File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1135",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1120",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1036.009",
+      "score": 1,
+      "comment": "Covered via: Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1505.002",
+      "score": 1,
+      "comment": "Covered via: File: File Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1082",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1071",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1074.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1053",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Modification, Process: Process Creation, Scheduled Job: Scheduled Job Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1498.002",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1176",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1499.002",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1195.003",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1106",
+      "score": 1,
+      "comment": "Covered via: Module: Module Load",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1558.005",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1070.007",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Modification, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1070.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Deletion, File: File Modification, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1024",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1005",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1140",
+      "score": 1,
+      "comment": "Covered via: File: File Modification, Process: Process Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1562",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Deletion, File: File Modification, Process: Process Creation, Process: Process Metadata, Process: Process Termination, Script: Script Execution, Service: Service Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1098.007",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1195",
+      "score": 1,
+      "comment": "Covered via: File: File Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1190",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1558",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Logon Session: Logon Session Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1555",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1567",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1219",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1560.002",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1079",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1036",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Metadata, File: File Modification, Process: Process Creation, Process: Process Metadata, Scheduled Job: Scheduled Job Metadata, Scheduled Job: Scheduled Job Modification, Service: Service Creation, Service: Service Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1552",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1070.008",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Deletion, File: File Modification, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1659",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1055",
+      "score": 1,
+      "comment": "Covered via: File: File Metadata, File: File Modification, Module: Module Load, Process: Process Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1567.004",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1139",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1205",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1503",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1218",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, Module: Module Load, Network Traffic: Network Connection Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1153",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1070.006",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Metadata, File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1620",
+      "score": 1,
+      "comment": "Covered via: Module: Module Load, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1016.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1480.002",
+      "score": 1,
+      "comment": "Covered via: File: File Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1564.011",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1611",
+      "score": 1,
+      "comment": "Covered via: Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1010",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1569.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Modification, Process: Process Creation, Service: Service Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1032",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1497.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1563.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Logon Session: Logon Session Creation, Network Traffic: Network Traffic Flow, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1029",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1572",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1036.011",
+      "score": 1,
+      "comment": "Covered via: Process: Process Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1009",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1550",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1011",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1562.004",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1560",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, Process: Process Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1483",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1021",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Logon Session: Logon Session Creation, Module: Module Load, Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1071.003",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1218.015",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1562.012",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Deletion, File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1107",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1145",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1555.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1491",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1557.003",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1563",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Logon Session: Logon Session Creation, Network Traffic: Network Traffic Flow, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1564.013",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.001",
+      "score": 1,
+      "comment": "Covered via: File: File Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1505.003",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, File: File Modification, Network Traffic: Network Traffic Flow, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1217",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1552.004",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1011.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1078.001",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1546.005",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Modification, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1574.006",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Modification, Module: Module Load, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1136.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1674",
+      "score": 1,
+      "comment": "Covered via: Process: Process Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1092",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1222",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Metadata, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1053.001",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1176.002",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.016",
+      "score": 1,
+      "comment": "Covered via: File: File Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1548",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Metadata, File: File Modification, Process: Process Creation, Process: Process Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1548.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Metadata, File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1110.003",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1090.002",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1056.003",
+      "score": 1,
+      "comment": "Covered via: File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1108",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1193",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1003.005",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1098.004",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Modification, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1673",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1215",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1125",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1016",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1496.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1087",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1090",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Module: Module Load, Process: Process Creation, Process: Process Metadata, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1562.006",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1136.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1564.014",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Metadata, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1020",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1219.001",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, Network Traffic: Network Connection Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1036.002",
+      "score": 1,
+      "comment": "Covered via: File: File Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.017",
+      "score": 1,
+      "comment": "Covered via: File: File Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1542.002",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1070",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Deletion, File: File Metadata, File: File Modification, Process: Process Creation, Scheduled Job: Scheduled Job Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1048.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1083",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1568",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1036.004",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Scheduled Job: Scheduled Job Metadata, Scheduled Job: Scheduled Job Modification, Service: Service Creation, Service: Service Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1188",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1114.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1074",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1649",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Logon Session: Logon Session Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1049",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1542",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Modification, Network Traffic: Network Connection Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1064",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1552.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1562.010",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation, Process: Process Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1497",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1102",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1552.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1568.003",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1104",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1657",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1480",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1606.001",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1654",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1567.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1205.001",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1204",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, Network Traffic: Network Connection Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1491.001",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1564.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Modification, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1048.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1057",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1562.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1497.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1072",
+      "score": 1,
+      "comment": "Covered via: Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1041",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1606",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1621",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation, Logon Session: Logon Session Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1554",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, File: File Deletion, File: File Metadata, File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1055.014",
+      "score": 1,
+      "comment": "Covered via: Module: Module Load",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1026",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1071.002",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1212",
+      "score": 1,
+      "comment": "Covered via: Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1102.003",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1210",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1534",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1169",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1199",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation, Logon Session: Logon Session Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1069.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1098",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Modification, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1048",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1547.006",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Modification, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1056.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1052.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1053.006",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Modification, Process: Process Creation, Scheduled Job: Scheduled Job Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1061",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1496.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1090.003",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1110",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059.004",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1219.003",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1562.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation, Process: Process Termination, Service: Service Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1565",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, File: File Deletion, File: File Metadata, File: File Modification, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1559",
+      "score": 1,
+      "comment": "Covered via: Module: Module Load, Process: Process Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1001",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1039",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1574",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Modification, Module: Module Load, Process: Process Creation, Service: Service Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059.011",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.005",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1078",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation, Logon Session: Logon Session Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1571",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1068",
+      "score": 1,
+      "comment": "Covered via: Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1531",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1110.004",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Metadata, Module: Module Load, Process: Process Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1556.006",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1564.006",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, Process: Process Creation, Service: Service Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1154",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.014",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, File: File Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1201",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1546",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Metadata, File: File Modification, Module: Module Load, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1546.004",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Modification, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1486",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Modification, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1488",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1553",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Metadata, File: File Modification, Module: Module Load, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1573",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1002",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1567.003",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1081",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1056",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Modification, Module: Module Load, Process: Process Creation, Process: Process Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566.004",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1195.002",
+      "score": 1,
+      "comment": "Covered via: File: File Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1036.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Metadata, File: File Modification, Process: Process Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1102.002",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1203",
+      "score": 1,
+      "comment": "Covered via: File: File Modification, Network Traffic: Network Traffic Flow, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1667",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1562.011",
+      "score": 1,
+      "comment": "Covered via: Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1573.002",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1567.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1570",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Metadata, Network Traffic: Network Traffic Flow, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1168",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1166",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1100",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1184",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1614.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1095",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.003",
+      "score": 1,
+      "comment": "Covered via: File: File Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1001.003",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1030",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1078.002",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation, Logon Session: Logon Session Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1553.004",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1499",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.004",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Metadata, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1065",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1614",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1564.007",
+      "score": 1,
+      "comment": "Covered via: File: File Metadata, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1656",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1494",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1090.004",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1557.002",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1518.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1564.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Modification, Process: Process Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1493",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059.006",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1070.010",
+      "score": 1,
+      "comment": "Covered via: File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1132",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1496",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1500",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1565.002",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1003.008",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1569",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Modification, Process: Process Creation, Service: Service Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1055.009",
+      "score": 1,
+      "comment": "Covered via: File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1213",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1070.009",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Deletion, File: File Modification, Process: Process Creation, Scheduled Job: Scheduled Job Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1146",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1036.010",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1194",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1200",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1219.002",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Connection Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1505",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Modification, Network Traffic: Network Traffic Flow, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1485",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Deletion, File: File Modification, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1132.002",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.006",
+      "score": 1,
+      "comment": "Covered via: File: File Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.010",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Metadata, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1130",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1022",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1070.004",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Deletion",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1189",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, Network Traffic: Network Connection Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1498",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1546.016",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1158",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1037.004",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Modification, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1111",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.002",
+      "score": 1,
+      "comment": "Covered via: File: File Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1071.001",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1059.005",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Module: Module Load, Process: Process Creation, Script: Script Execution",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1564.005",
+      "score": 1,
+      "comment": "Covered via: File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1543.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Modification, Process: Process Creation, Service: Service Creation, Service: Service Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1668",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Termination",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1136",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1547.013",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Modification, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1672",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1204.004",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, Network Traffic: Network Connection Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1151",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1018",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Network Traffic: Network Connection Creation, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1046",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1518",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1622",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1036.006",
+      "score": 1,
+      "comment": "Covered via: File: File Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1052",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1105",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1055.008",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1653",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Modification",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1665",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1564.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Metadata, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1001.002",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1204.001",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, Network Traffic: Network Connection Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1480.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1008",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1124",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1053.002",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Modification, Network Traffic: Network Traffic Flow, Process: Process Creation, Scheduled Job: Scheduled Job Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1556",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, File: File Modification, Logon Session: Logon Session Creation, Module: Module Load",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1546.017",
+      "score": 1,
+      "comment": "Covered via: File: File Modification, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1056.004",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Creation, File: File Modification, Module: Module Load, Process: Process Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1495",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1490",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, File: File Deletion, Process: Process Creation, Service: Service Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566.003",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1090.001",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1094",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1102.001",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1001.001",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1043",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1505.001",
+      "score": 0,
+      "comment": "No mapped data source from enabled logging",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1561.001",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1048.003",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1027.015",
+      "score": 1,
+      "comment": "Covered via: File: File Creation, File: File Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1078.003",
+      "score": 1,
+      "comment": "Covered via: Logon Session: Logon Session Creation, Logon Session: Logon Session Metadata",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1669",
+      "score": 1,
+      "comment": "Covered via: Network Traffic: Network Connection Creation, Network Traffic: Network Traffic Flow",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1211",
+      "score": 1,
+      "comment": "Covered via: Process: Process Creation",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1529",
+      "score": 1,
+      "comment": "Covered via: Command: Command Execution, Process: Process Creation",
+      "enabled": true
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#ffffff",
+      "#1f77b4"
+    ],
+    "minValue": 0,
+    "maxValue": 1
+  },
+  "legendItems": [
+    {
+      "label": "No coverage",
+      "color": "#ffffff"
+    },
+    {
+      "label": "Covered (\u22651 data source)",
+      "color": "#1f77b4"
+    }
+  ],
+  "showTacticRowBackground": true,
+  "tacticRowBackground": "#f0f0f0",
+  "selectTechniquesAcrossTactics": true,
+  "selectSubtechniquesWithParent": false
+}

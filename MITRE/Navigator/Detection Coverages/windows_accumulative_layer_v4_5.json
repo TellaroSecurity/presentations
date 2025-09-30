@@ -1,0 +1,3669 @@
+{
+  "version": "4.5",
+  "name": "Windows \u2013 Sigma Coverage (Accumulative)",
+  "description": "Accumulative scoring = number of Sigma rules in Windows that reference each MITRE technique ID.",
+  "domain": "enterprise-attack",
+  "techniques": [
+    {
+      "techniqueID": "T1001.003",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1003",
+      "score": 23.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "23"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1003.001",
+      "score": 67.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "67"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1003.002",
+      "score": 23.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "23"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1003.003",
+      "score": 20.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "20"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1003.004",
+      "score": 10.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "10"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1003.005",
+      "score": 8.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "8"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1003.006",
+      "score": 7.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "7"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1005",
+      "score": 7.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "7"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1006",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1007",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1008",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1010",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1012",
+      "score": 9.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "9"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1016",
+      "score": 5.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "5"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1018",
+      "score": 12.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "12"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1020",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1021",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1021.001",
+      "score": 12.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "12"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1021.002",
+      "score": 31.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "31"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1021.003",
+      "score": 9.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "9"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1021.004",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1021.005",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1021.006",
+      "score": 8.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "8"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1027",
+      "score": 84.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "84"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1027.001",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1027.002",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1027.003",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1027.004",
+      "score": 5.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "5"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1027.005",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1027.009",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1027.010",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1033",
+      "score": 21.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "21"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1036",
+      "score": 37.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "37"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1036.002",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1036.003",
+      "score": 23.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "23"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1036.005",
+      "score": 9.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "9"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1036.007",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1037.001",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1039",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1040",
+      "score": 6.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "6"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1041",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1046",
+      "score": 10.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "10"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1047",
+      "score": 42.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "42"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1048",
+      "score": 7.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "7"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1048.001",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1048.003",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1049",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1053",
+      "score": 5.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "5"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1053.002",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1053.005",
+      "score": 28.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "28"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1055",
+      "score": 23.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "23"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1055.001",
+      "score": 6.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "6"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1055.003",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1055.011",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1055.012",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1056",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1056.001",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1056.002",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1057",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1059",
+      "score": 55.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "55"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1059.001",
+      "score": 177.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "177"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1059.003",
+      "score": 22.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "22"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1059.005",
+      "score": 17.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "17"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1059.006",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1059.007",
+      "score": 14.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "14"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1068",
+      "score": 10.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "10"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1069",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1069.001",
+      "score": 13.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "13"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1069.002",
+      "score": 14.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "14"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1070",
+      "score": 16.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "16"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1070.001",
+      "score": 6.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "6"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1070.003",
+      "score": 5.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "5"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1070.004",
+      "score": 11.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "11"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1070.005",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1070.006",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1071",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1071.001",
+      "score": 10.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "10"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1071.004",
+      "score": 5.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "5"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1072",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1074.001",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1078",
+      "score": 9.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "9"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1078.001",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1078.002",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1078.003",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1082",
+      "score": 15.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "15"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1083",
+      "score": 6.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "6"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1087",
+      "score": 13.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "13"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1087.001",
+      "score": 9.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "9"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1087.002",
+      "score": 20.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "20"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1090",
+      "score": 14.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "14"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1090.001",
+      "score": 6.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "6"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1090.002",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1090.003",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1091",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1095",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1098",
+      "score": 13.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "13"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1102",
+      "score": 11.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "11"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1102.001",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1104",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1105",
+      "score": 49.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "49"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1106",
+      "score": 10.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "10"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1110",
+      "score": 7.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "7"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1110.001",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1110.002",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1112",
+      "score": 71.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "71"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1113",
+      "score": 6.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "6"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1114",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1114.001",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1115",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1119",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1120",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1123",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1124",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1125",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1127",
+      "score": 18.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "18"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1127.001",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1132.001",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1133",
+      "score": 10.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "10"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1134",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1134.001",
+      "score": 9.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "9"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1134.002",
+      "score": 6.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "6"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1134.003",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1134.004",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1134.005",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1135",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1136.001",
+      "score": 8.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "8"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1136.002",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1137",
+      "score": 8.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "8"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1137.002",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1137.003",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1137.006",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1140",
+      "score": 8.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "8"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1176.001",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1185",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1187",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1190",
+      "score": 9.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "9"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1195",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1195.001",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1197",
+      "score": 14.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "14"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1200",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1201",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1202",
+      "score": 36.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "36"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1203",
+      "score": 8.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "8"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1204",
+      "score": 5.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "5"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1204.001",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1204.002",
+      "score": 20.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "20"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1204.004",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1207",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1210",
+      "score": 8.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "8"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1211",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1212",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1216",
+      "score": 13.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "13"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1216.001",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1217",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1218",
+      "score": 125.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "125"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1218.001",
+      "score": 5.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "5"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1218.002",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1218.003",
+      "score": 7.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "7"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1218.005",
+      "score": 7.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "7"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1218.007",
+      "score": 9.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "9"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1218.008",
+      "score": 8.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "8"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1218.009",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1218.010",
+      "score": 17.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "17"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1218.011",
+      "score": 27.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "27"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1218.013",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1219",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1219.002",
+      "score": 37.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "37"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1220",
+      "score": 5.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "5"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1222",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1222.001",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1482",
+      "score": 17.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "17"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1484.001",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1485",
+      "score": 6.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "6"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1486",
+      "score": 7.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "7"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1489",
+      "score": 9.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "9"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1490",
+      "score": 17.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "17"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1491.001",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1496",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1497.001",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1499.001",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1499.004",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1505.002",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1505.003",
+      "score": 15.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "15"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1505.004",
+      "score": 5.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "5"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1505.005",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1518",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1518.001",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1526",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1528",
+      "score": 6.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "6"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1529",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1531",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1539",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1542.001",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1542.003",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1543",
+      "score": 9.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "9"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1543.003",
+      "score": 35.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "35"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1546",
+      "score": 7.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "7"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1546.001",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1546.002",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1546.003",
+      "score": 11.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "11"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1546.007",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1546.008",
+      "score": 6.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "6"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1546.009",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1546.010",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1546.011",
+      "score": 6.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "6"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1546.012",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1546.013",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1546.015",
+      "score": 8.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "8"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1547",
+      "score": 7.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "7"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1547.001",
+      "score": 29.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "29"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1547.002",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1547.003",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1547.004",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1547.005",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1547.008",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1547.009",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1547.010",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1547.014",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1547.015",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1548",
+      "score": 8.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "8"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1548.002",
+      "score": 54.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "54"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1550",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1550.002",
+      "score": 5.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "5"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1550.003",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1552",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1552.001",
+      "score": 8.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "8"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1552.002",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1552.004",
+      "score": 6.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "6"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1552.006",
+      "score": 5.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "5"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1553",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1553.002",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1553.003",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1553.004",
+      "score": 7.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "7"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1553.005",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1554",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1555",
+      "score": 7.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "7"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1555.003",
+      "score": 7.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "7"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1555.004",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1555.005",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1556",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1556.002",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1557",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1557.001",
+      "score": 8.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "8"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1557.003",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1558",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1558.003",
+      "score": 14.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "14"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1559.001",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1559.002",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1560",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1560.001",
+      "score": 10.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "10"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1562",
+      "score": 19.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "19"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1562.001",
+      "score": 94.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "94"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1562.002",
+      "score": 21.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "21"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1562.004",
+      "score": 17.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "17"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1562.006",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1562.010",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1563.002",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1564",
+      "score": 9.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "9"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1564.001",
+      "score": 6.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "6"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1564.002",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1564.003",
+      "score": 7.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "7"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1564.004",
+      "score": 22.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "22"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1564.006",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1565",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1566",
+      "score": 5.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "5"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1566.001",
+      "score": 17.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "17"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1567",
+      "score": 8.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "8"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1567.001",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1567.002",
+      "score": 10.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "10"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1568.002",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1569",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1569.002",
+      "score": 35.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "35"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1570",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1571",
+      "score": 3.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "3"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1572",
+      "score": 21.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "21"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1573",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1574",
+      "score": 7.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "7"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1574.001",
+      "score": 75.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "75"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1574.005",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1574.007",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1574.008",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1574.011",
+      "score": 11.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "11"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1574.012",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1584",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1587",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1587.001",
+      "score": 7.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "7"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1588",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1588.002",
+      "score": 9.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "9"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1589.002",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1590",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1590.001",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1590.002",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1593.003",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1595",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1599.001",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1608",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1614.001",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1615",
+      "score": 5.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "5"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1620",
+      "score": 2.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "2"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1622",
+      "score": 1.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "1"
+        }
+      ],
+      "showSubtechniques": false
+    },
+    {
+      "techniqueID": "T1649",
+      "score": 4.0,
+      "enabled": true,
+      "metadata": [
+        {
+          "name": "Score",
+          "value": "4"
+        }
+      ],
+      "showSubtechniques": false
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#FFF9E6",
+      "#FFE8B3",
+      "#FFC880",
+      "#FF8F66",
+      "#D2222D"
+    ],
+    "minValue": 0.0,
+    "maxValue": 177.0
+  },
+  "legendItems": [
+    {
+      "label": "No coverage",
+      "color": "#EEEEEE"
+    },
+    {
+      "label": "Low",
+      "color": "#FFE8B3"
+    },
+    {
+      "label": "Medium",
+      "color": "#FFC880"
+    },
+    {
+      "label": "High",
+      "color": "#FF8F66"
+    },
+    {
+      "label": "Highest",
+      "color": "#D2222D"
+    }
+  ],
+  "showTacticRowBackground": true,
+  "tacticRowBackground": "#FAFAFA",
+  "selectTechniquesAcrossTactics": true,
+  "sorting": 0
+}
